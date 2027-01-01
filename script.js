@@ -21,13 +21,3 @@ if (menuButton && navigation) {
 
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
-
-const enquiryForm = document.querySelector("#enquiry-form");
-const formStatus = document.querySelector("#form-status");
-if (enquiryForm && formStatus) {
-  enquiryForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-    formStatus.textContent = "Thanks for trying the preview. No details were sent or saved. Secure form delivery will be enabled before launch.";
-    enquiryForm.reset();
-  });
-}
